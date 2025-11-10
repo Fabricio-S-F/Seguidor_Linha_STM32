@@ -1,0 +1,4 @@
+.metadata/*
+SEGUIDOR_LINHA/Debug/*
+*.o
+*.d
